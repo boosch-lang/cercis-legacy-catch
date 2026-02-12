@@ -1,0 +1,275 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Authorized.master.cs" Inherits="Maddux.Pitch.Authorized" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" lang="<%= System.Threading.Thread.CurrentThread.CurrentUICulture.TwoLetterISOLanguageName %>">
+<head runat="server">
+    <title>
+        <asp:Literal runat="server" Text='<%# string.IsNullOrEmpty(Page.Title) ? GetGlobalResourceObject("AppResources", "AuthorizedMasterDefaultTitle") as string : Page.Title %>' />
+    </title>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta property="og:title" content="Cercis" />
+    <meta property="og:type" content="website" />
+    <meta id="ogUrl" runat="server" property="og:url" content="" />
+    <meta id="ogImage" runat="server" property="og:image" content="" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/fontawesome-all.css" />
+    <link rel="stylesheet" href="css/lightbox.css" />
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@8"></script>
+    <link href="css/fonts.css" rel="stylesheet" />
+    <link href="css/cercis.css" rel="stylesheet" />
+
+    <style>
+        /* Ensure header/footer logos use the same constraints and are vertically centered */
+        .brand-logo img,
+        .navbar-brand img {
+            max-height: 40px;
+            height: auto;
+            display: block;
+            vertical-align: middle;
+        }
+
+        /* Match footer horizontal padding to the navbar's left/right padding (40px) so logos align */
+        footer.container-fluid {
+            padding-left: 40px !important;
+            padding-right: 40px !important;
+        }
+
+        .navbar {
+            background-color: #d4dce5;
+            padding: 10px 40px;
+            align-items: center;
+        }
+
+        .navbar-nav {
+            gap: 30px;
+        }
+
+        .dropdown-toggle::after {
+            margin-left: 5px;
+        }
+
+        .cart-icon-container {
+            position: relative;
+            display: inline-block;
+        }
+
+
+        .cart-link {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: rgba(11, 95, 168, 1);
+            font-size: 20px;
+            font-weight: 400;
+            text-decoration: none;
+            transition: color .15s ease-in-out;
+        }
+
+        /* make the icon inherit the link color and animate color changes */
+        .cart-icon {
+            font-size: 34px;
+            color: currentColor;
+            line-height: 50px;
+            transition: color .15s ease-in-out;
+        }
+
+        .cart-icon-badge {
+            position: absolute;
+            top: 0;
+            right: 0;
+            transform: translate(50%, -35%);
+            font-weight: bold;
+            background-color: transparent;
+            color: currentColor;
+            z-index: 2;
+            line-height: 1;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 4px;
+            min-width: 20px;
+            height: 20px;
+            border-radius: 999px;
+            transition: color .15s ease-in-out;
+        }
+
+        .cart-icon-container a .cart-icon {
+            font-size: 34px;
+            line-height: 50px;
+            vertical-align: middle;
+        }
+
+        /* explicit rule to ensure badge follows link hover even if specificity differs */
+        .cart-link:hover .cart-icon-badge,
+        .navbar-nav li:hover .cart-icon-badge {
+            color: currentColor;
+        }
+
+        .account-link, .account-container, .account-container li {
+            width: 190px;
+            max-width: 190px;
+        }
+
+        .account-link {
+            border-radius: 25px !important;
+            color: inherit;
+            transition: color .15s ease-in-out;
+        }
+
+            .account-link:hover, .account-link.show {
+                color: black;
+            }
+
+            .account-link.show {
+                border-bottom-left-radius: 0 !important;
+                border-bottom-right-radius: 0 !important;
+            }
+
+        .account-container {
+            top: 42px !important;
+            border: unset;
+        }
+
+        footer .text-primary {
+            color: rgba(11, 95, 168, 1) !important;
+        }
+
+            footer .text-primary:hover,
+            footer .text-primary:focus {
+                color: rgba(11, 95, 168, 0.85) !important;
+            }
+
+        /* Make footer stick to the bottom when page content is short.
+           Approach: make the page form a column flex container and let the main content grow.
+           Restrict flex growth to the top-level content to avoid affecting page-local .redbud-margin elements. */
+        form#frmMain {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+            /* Let header/footer keep their natural size */
+            form#frmMain > header,
+            form#frmMain > footer {
+                flex: 0 0 auto;
+            }
+
+            /* Only make the top-level redbud-margin (direct child of the form) grow.
+           This prevents nested .redbud-margin elements inside pages (like order.aspx) from becoming flex items. */
+            form#frmMain > .redbud-margin {
+                flex: 1 1 auto;
+                min-height: 0; /* prevents child overflow issues in some browsers */
+            }
+
+                /* Ensure the inner content container under the top-level redbud-margin can expand/shrink as needed */
+                form#frmMain > .redbud-margin > #pageContentColumns {
+                    flex: 1 1 auto;
+                    min-height: 0;
+                }
+
+        /* Fallback: if any content after .redbud-margin is added (cphBody2), allow it to flow;
+           keep footer pushed down using auto margin as defensive measure for older browsers */
+        footer {
+            margin-top: auto;
+        }
+    </style>
+
+    <asp:ContentPlaceHolder ID="cphHeader" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form runat="server" id="frmMain" novalidate>
+        <header class="navbar navbar-expand-lg">
+            <!-- Toggle button for mobile view -->
+            <button class="navbar-toggler ms-2" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Logo -->
+            <a class="navbar-brand brand-logo" href="/">
+                <img src="img/cercis_small.png" alt="Logo">
+            </a>
+
+            <!-- Navbar links -->
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li id="mnuShop" runat="server" class="nav-item">
+                        <a class="nav-link" href="/default.aspx"><%= GetGlobalResourceObject("AppResources", "NavShop") %></a>
+                    </li>
+                    <li id="mnuOrder" runat="server" class="">
+                        <a class="nav-link" href="/order.aspx"><%= GetGlobalResourceObject("AppResources", "NavMyOrders") %></a>
+                    </li>
+                    <li id="mnuResources" runat="server">
+                        <a class="nav-link" href="/resources.aspx"><%= GetGlobalResourceObject("AppResources", "NavResources") %></a>
+                    </li>
+                    <li id="mnuAccount" runat="server" class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle account-link" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-haspopup="true" aria-expanded="false"><%= GetGlobalResourceObject("AppResources", "NavMyProfile") %>
+                        </a>
+                        <ul class="dropdown-menu pop-300 fs-20 account-container" aria-labelledby="navbarDropdown">
+                            <li id="mnuProfileDetails" runat="server"><a class="dropdown-item nav-link" href="/account.aspx" title="Profile Details"><%= GetGlobalResourceObject("AppResources", "NavProfileDetails") %></a></li>
+                            <li id="mnuPassword" runat="server"><a class="dropdown-item nav-link" href="/changepassword.aspx" title="Password"><%= GetGlobalResourceObject("AppResources", "NavPassword") %></a></li>
+                            <li id="mnuLogOut" runat="server"><a class="dropdown-item nav-link" href="/logout.aspx" title="Logout"><%= GetGlobalResourceObject("AppResources", "NavLogout") %></a></li>
+                        </ul>
+                    </li>
+                    <li>
+                        <a href="cart.aspx" class="nav-link cart-link" title="Cart" aria-label="Cart">
+                            <span><%= GetGlobalResourceObject("AppResources", "NavCart") %></span>
+                            <div class="cart-icon-container">
+                                <i class="fa fa-shopping-cart cart-icon" aria-hidden="true"></i>
+                                <span class="badge cart-icon-badge" runat="server" id="supCartTotal">0</span>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </header>
+
+        <!-- Page Content -->
+        <div class="redbud-margin">
+            <div class="container-fluid" id="pageContentColumns" runat="server" style="overflow-x: hidden;">
+                <div class="row justify-content-center">
+                    <div class="col-12">
+                        <asp:Literal Text="" ID="litMessage" runat="server" />
+                        <asp:ContentPlaceHolder ID="cphBody" runat="server">
+                        </asp:ContentPlaceHolder>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <asp:ContentPlaceHolder ID="cphBody2" runat="server">
+        </asp:ContentPlaceHolder>
+
+        <footer class="container-fluid d-flex align-items-center px-5">
+            <div class="row w-100">
+                <div class="col-auto">
+                    <a class="brand-logo" href="/">
+                        <img src="img/cercis_small.png" alt="Logo">
+                    </a>
+                </div>
+
+                <div class="col"></div>
+
+                <div class="col-auto d-flex align-items-center justify-content-end mt-2 mt-sm-0">
+                    <span class="fs-20 ms-400 text-primary" aria-hidden="false"><%= GetGlobalResourceObject("AppResources", "ContactUs") %></span>
+                    <a href='mailto:<%= GetGlobalResourceObject("AppResources", "CompanyEmailAddress") %>' class="fs-15 ms-300 ms-5 text-primary"><%= GetGlobalResourceObject("AppResources", "CompanyEmailAddress") %></a>
+                </div>
+            </div>
+        </footer>
+        <script type="text/javascript" src="js/jquery-1.9.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+        <script type="text/javascript" src="js/moment.min.js"></script>
+        <script type="text/javascript" src="js/utils.js"></script>
+        <script type="text/javascript" src="js/lightbox.js"></script>
+        <script>
+            lightbox.option({
+                'resizeDuration': 200
+            })
+        </script>
+        <asp:ContentPlaceHolder ID="cphScript" runat="server">
+        </asp:ContentPlaceHolder>
+    </form>
+</body>
+</html>

@@ -1,0 +1,128 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Login.master.cs" Inherits="Maddux.Pitch.Login" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml" class="login_page" lang="<%= System.Threading.Thread.CurrentThread.CurrentUICulture.TwoLetterISOLanguageName %>">
+<head runat="server">
+    <title>
+        <asp:Literal runat="server" Text='<%# string.IsNullOrEmpty(Page.Title) ? GetGlobalResourceObject("AppResources", "LoginMasterPageTitle") as string : Page.Title %>' />
+    </title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/cercis.css" />
+    <style>
+        input[type="checkbox"] + label {
+            padding-left: 5px;
+        }
+
+        .container {
+            max-width: 1420px !important;
+        }
+
+
+        .brand-logo {
+            position: absolute;
+            left: 50%;
+            margin-left: -86.28px; /*Half of the width of the logo*/
+            top: 12px;
+            max-height: 50px;
+        }
+    </style>
+
+</head>
+<body>
+    <header class="navbar navbar-expand navbar-light pt-4">
+        <div class="container">
+            <a class="navbar-brand" href="/login.aspx">
+                <img src="img/Cercis.png" alt="Cercis Logo" title="Cercis Logo" class="brand-logo" />
+            </a>
+        </div>
+    </header>
+    <div style="height: 80px"></div>
+
+    <form id="form1" runat="server" autocomplete="off">
+        <asp:ContentPlaceHolder ID="cphForm" runat="server"></asp:ContentPlaceHolder>
+    </form>
+    <footer class="container-fluid d-flex align-items-center px-5">
+        <div class="row w-100">
+            <div class="col-auto ms-500 fs-20">
+                <%= GetGlobalResourceObject("AppResources", "ContactUs") %>
+            </div>
+
+            <div class="col-auto ms-300 fs-15 d-flex align-items-center" style="margin-left: 40px;">
+                <a href="mailto:"><%= GetGlobalResourceObject("AppResources", "CompanyEmailAddress") %></a>
+            </div>
+
+            <div class="col"></div>
+
+            <div class="col-auto text-end ms-300 fs-15">
+                <%= GetGlobalResourceObject("AppResources", "FooterCopyright") %>&nbsp;<%= DateTime.Now.Year.ToString() %>
+            </div>
+
+        </div>
+    </footer>
+    <!-- Member detail modal -->
+    <div class="modal fade" id="modalView" tabindex="-1" role="dialog" aria-labelledby="modalView" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div style="background-color: #ed174c!important" class="modal-header text-white">
+                    <h4 class="modal-title font-weight-bold" id="modalViewTitle">
+                        <asp:Label ID="lblPrivacyTitle" runat="server"
+                            Text="<%$ Resources:AppResources, PrivacyTitle %>"></asp:Label>
+                    </h4>
+                </div>
+                <div id="divModalViewBody" class="modal-body">
+                    <h4 class="font-weight-bold">
+                        <asp:Label ID="lblPrivacyStatementTitle" runat="server"
+                            Text="<%$ Resources:AppResources, PrivacyStatementTitle %>"></asp:Label>
+                    </h4>
+                    <p>
+                        <asp:Label ID="lblPrivacyIntroBody" runat="server"
+                            Text="<%$ Resources:AppResources, PrivacyIntroBody %>"></asp:Label>
+                    </p>
+                    <h5 class="font-weight-bold">
+                        <asp:Label ID="lblWhatIsPersonalInformationTitle" runat="server"
+                            Text="<%$ Resources:AppResources, WhatIsPersonalInformationTitle %>"></asp:Label>
+                    </h5>
+                    <p>
+                        <asp:Label ID="lblWhatIsPersonalInformationBody" runat="server"
+                            Text="<%$ Resources:AppResources, WhatIsPersonalInformationBody %>"></asp:Label>
+                    </p>
+                    <h5 class="font-weight-bold">
+                        <asp:Label ID="lblCollectionUseDisclosureTitle" runat="server"
+                            Text="<%$ Resources:AppResources, CollectionUseDisclosureTitle %>"></asp:Label>
+                    </h5>
+                    <p>
+                        <asp:Label ID="lblCollectionUseDisclosureBody" runat="server"
+                            Text="<%$ Resources:AppResources, CollectionUseDisclosureBody %>"></asp:Label>
+                    </p>
+                    <p>
+                        <asp:Label ID="lblAccuracyRetentionBody" runat="server"
+                            Text="<%$ Resources:AppResources, AccuracyRetentionBody %>"></asp:Label>
+                    </p>
+                    <h5 class="font-weight-bold">
+                        <asp:Label ID="lblConsentTitle" runat="server"
+                            Text="<%$ Resources:AppResources, ConsentTitle %>"></asp:Label>
+                    </h5>
+                    <p>
+                        <asp:Label ID="lblConsentBody" runat="server"
+                            Text="<%$ Resources:AppResources, ConsentBody %>"></asp:Label>
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-default" data-dismiss="modal">
+                        <asp:Label ID="lblCloseButtonText" runat="server"
+                            Text="<%$ Resources:AppResources, CloseButtonText %>"></asp:Label>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-beta.3/js/bootstrap.min.js" integrity="sha384-a5N7Y/aK3qNeh15eJKGWxsqtnX/wWdSZSKp+81YjTmS15nvnvxKHuzaWwXHDli+4" crossorigin="anonymous"></script>
+    <asp:ContentPlaceHolder ID="cphScript" runat="server"></asp:ContentPlaceHolder>
+</body>
+</html>

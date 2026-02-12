@@ -1,0 +1,1158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="SignInLabel" xml:space="preserve">
+    <value>Connexion au magasin</value>
+    <comment>Login.aspx</comment>
+  </data>
+  <data name="EmailPlaceholder" xml:space="preserve">
+    <value>Veuillez saisir votre adresse e-mail</value>
+  </data>
+  <data name="InvalidUserName" xml:space="preserve">
+    <value>Nous ne trouvons pas cette adresse e-mail. Veuillez réessayer.</value>
+  </data>
+  <data name="InactiveUser" xml:space="preserve">
+    <value>Ce compte e-mail n'est pas actuellement actif. Veuillez essayer une autre adresse e-mail ou contacter l'administrateur du site.</value>
+  </data>
+  <data name="PasswordPlaceholder" xml:space="preserve">
+    <value>Veuillez saisir votre mot de passe</value>
+  </data>
+  <data name="InvalidPassword" xml:space="preserve">
+    <value>Mot de passe invalide (la casse est significative).</value>
+  </data>
+  <data name="RememberMeLabel" xml:space="preserve">
+    <value>Se souvenir de moi</value>
+  </data>
+  <data name="ForgotPasswordLink" xml:space="preserve">
+    <value>Mot de passe oublié</value>
+  </data>
+  <data name="LoginButton" xml:space="preserve">
+    <value>Connexion</value>
+  </data>
+  <data name="GetPasswordTitle" xml:space="preserve">
+    <value>Obtenir votre mot de passe.</value>
+    <comment>getpwd.aspx</comment>
+  </data>
+  <data name="PasswordSentSuccess" xml:space="preserve">
+    <value>Votre mot de passe a été envoyé.</value>
+    <comment>getpwd.aspx</comment>
+  </data>
+  <data name="PasswordSentError" xml:space="preserve">
+    <value>Une erreur s'est produite lors de l'envoi de votre mot de passe.</value>
+    <comment>getpwd.aspx</comment>
+  </data>
+  <data name="SendPasswordButton" xml:space="preserve">
+    <value>Envoyer le mot de passe</value>
+    <comment>getpwd.aspx</comment>
+  </data>
+  <data name="BackToHomeLink" xml:space="preserve">
+    <value>Retour à l'accueil</value>
+    <comment>getpwd.aspx, register.aspx</comment>
+  </data>
+  <data name="AuthorizedMasterTitle" xml:space="preserve">
+    <value>Cercis | Connexion</value>
+  </data>
+  <data name="DashboardPageTitle" xml:space="preserve">
+    <value>Tableau de bord | Cercis</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="FilterByShipWeek" xml:space="preserve">
+    <value>Filtrer par semaine d'expédition</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="FilterAll" xml:space="preserve">
+    <value>Toutes</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="VolumeDiscountLabel" xml:space="preserve">
+    <value>Remise de volume</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="UpdatedPriceLabel" xml:space="preserve">
+    <value>*Prix mis à jour</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="UnitsLabel" xml:space="preserve">
+    <value>UNITÉS</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="OrderByShipWeekHeader" xml:space="preserve">
+    <value>Commander par semaine d'expédition</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="ResetOrderButton" xml:space="preserve">
+    <value>Réinitialiser la commande</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="CustomizeButton" xml:space="preserve">
+    <value>Personnaliser</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="ViewDetailsButton" xml:space="preserve">
+    <value>Voir les détails</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="OrderRequiresLabel" xml:space="preserve">
+    <value>Votre commande nécessite</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="MoreLabel" xml:space="preserve">
+    <value>de plus</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="ResetToBestMixButton" xml:space="preserve">
+    <value>Réinitialiser au meilleur mélange</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="UpdateCustomOrderButton" xml:space="preserve">
+    <value>Mettre à jour votre commande personnalisée</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="QuantityHeader" xml:space="preserve">
+    <value>Quantité</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="SmartStackHeader" xml:space="preserve">
+    <value>Smart Stack</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="ItemImageHeader" xml:space="preserve">
+    <value>Image</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="DescriptionHeader" xml:space="preserve">
+    <value>Description</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="ItemNumberHeader" xml:space="preserve">
+    <value>SKU</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="CaseHeader" xml:space="preserve">
+    <value>À l’unité / Caisse</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="QtyHeader" xml:space="preserve">
+    <value>Qté</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="BasePriceHeader" xml:space="preserve">
+    <value>Prix de base</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="DiscountedPriceHeader" xml:space="preserve">
+    <value>Coût</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="SelectDesiredStoresLabel" xml:space="preserve">
+    <value>Sélectionner les magasins souhaités</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="CreateAndViewOrderButtonLine1" xml:space="preserve">
+    <value>Créer et</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="CreateAndViewOrderButtonLine2" xml:space="preserve">
+    <value>voir la commande</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="ProceedToCartButton" xml:space="preserve">
+    <value>Aller au panier</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="ModalLoadingTitle" xml:space="preserve">
+    <value>Chargement...</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="LoadingAltText" xml:space="preserve">
+    <value>Chargement...</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="NavShop" xml:space="preserve">
+    <value>Magasin</value>
+  </data>
+  <data name="NavMyOrders" xml:space="preserve">
+    <value>Mes commandes</value>
+  </data>
+  <data name="NavResources" xml:space="preserve">
+    <value>Ressources</value>
+  </data>
+  <data name="NavMyProfile" xml:space="preserve">
+    <value>Mon profil</value>
+  </data>
+  <data name="NavProfileDetails" xml:space="preserve">
+    <value>Détails du profil</value>
+  </data>
+  <data name="NavPassword" xml:space="preserve">
+    <value>Mot de passe</value>
+  </data>
+  <data name="NavLogout" xml:space="preserve">
+    <value>Déconnexion</value>
+  </data>
+  <data name="FooterPhoneLabel" xml:space="preserve">
+    <value>Téléphone :</value>
+  </data>
+  <data name="FooterEmailLabel" xml:space="preserve">
+    <value>Courriel :</value>
+  </data>
+  <data name="AccountPageTitle" xml:space="preserve">
+    <value>Profil | Cercis</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="AccountProfileHeader" xml:space="preserve">
+    <value>Profil</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="SaveButton" xml:space="preserve">
+    <value>Enregistrer</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="AccountChangesSaved" xml:space="preserve">
+    <value>Vos modifications ont été enregistrées avec succès.</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="RequiredFieldNote" xml:space="preserve">
+    <value>* Champ obligatoire</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="ContactToModifyNote" xml:space="preserve">
+    <value>** Veuillez nous contacter à</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="OrCallLabel" xml:space="preserve">
+    <value>ou nous appeler au</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="BusinessShippingHeader" xml:space="preserve">
+    <value>Adresse commerciale / d'expédition</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="CompanyNameLabel" xml:space="preserve">
+    <value>Nom du magasin</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="TitleLabel" xml:space="preserve">
+    <value>Titre</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="FirstNameLabel" xml:space="preserve">
+    <value>Prénom</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="LastNameLabel" xml:space="preserve">
+    <value>Nom de famille</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="AddressLabel" xml:space="preserve">
+    <value>Adresse</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="CityLabel" xml:space="preserve">
+    <value>Ville</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="ProvinceLabel" xml:space="preserve">
+    <value>Province</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="CountryLabel" xml:space="preserve">
+    <value>Pays</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="SelectCountryOption" xml:space="preserve">
+    <value>---Sélectionnez un pays---</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="PostalCodeLabel" xml:space="preserve">
+    <value>Code postal</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="BillingAddressHeader" xml:space="preserve">
+    <value>Adresse de facturation et contact</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="SameAsShippingLabel" xml:space="preserve">
+    <value>Identique aux informations d'expédition ?</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="BillingPhoneLabel" xml:space="preserve">
+    <value>Téléphone de facturation</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="PhoneEmailHeader" xml:space="preserve">
+    <value>Contact - téléphone et courriel</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="PhoneLabel" xml:space="preserve">
+    <value>Téléphone</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="EmailLabel" xml:space="preserve">
+    <value>Courriel principal (accès au site Web et notifications)</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="FaxLabel" xml:space="preserve">
+    <value>Fax</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="AlternateEmailLabel" xml:space="preserve">
+    <value>Courriel secondaire (notifications seulement)</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="MobileLabel" xml:space="preserve">
+    <value>Mobile</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="WebsiteLabel" xml:space="preserve">
+    <value>Site Web</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="UnsavedChangesWarning" xml:space="preserve">
+    <value>Vous avez des modifications non enregistrées. Êtes-vous sûr de vouloir quitter cette page ?</value>
+    <comment>account.aspx onbeforeunload warning</comment>
+  </data>
+  <data name="RegisterHeader" xml:space="preserve">
+    <value>Demande d’ouverture de compte</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="RegisterRequestSubmitted" xml:space="preserve">
+    <value>Votre demande a été envoyée à l'équipe d'administration de Cercis. Elle sera examinée dans les plus brefs délais, et vos identifiants de connexion vous seront envoyés par courriel une fois le traitement terminé. Merci de votre patience.</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="RegisterRequestError" xml:space="preserve">
+    <value>Une erreur s'est produite lors de l'envoi de votre demande d'inscription. Veuillez réessayer.</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="CompanyNamePlaceholder" xml:space="preserve">
+    <value>Nom du magasin (e.g. Canadian Tire #999 Toronto)</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="ContactNamePlaceholder" xml:space="preserve">
+    <value>Votre nom</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="EmailAddressPlaceholder" xml:space="preserve">
+    <value>Adresse courriel</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="AddressPlaceholder" xml:space="preserve">
+    <value>Adresse</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="CityPlaceholder" xml:space="preserve">
+    <value>Ville</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="PostalCodePlaceholder" xml:space="preserve">
+    <value>Code postal</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="PhonePlaceholder" xml:space="preserve">
+    <value>Téléphone</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="CommentsPlaceholder" xml:space="preserve">
+    <value>Commentaires</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="RequestAccountButton" xml:space="preserve">
+    <value>Créer un compte</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="FooterCopyright" xml:space="preserve">
+    <value>Droit d'auteur</value>
+  </data>
+  <data name="ChangePasswordPageTitle" xml:space="preserve">
+    <value>Cercis | Modifier le mot de passe</value>
+    <comment>changepassword.aspx</comment>
+  </data>
+  <data name="OriginalPasswordLabel" xml:space="preserve">
+    <value>Mot de passe actuel</value>
+    <comment>changepassword.aspx</comment>
+  </data>
+  <data name="NewPasswordLabel" xml:space="preserve">
+    <value>Nouveau mot de passe</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="ConfirmNewPasswordLabel" xml:space="preserve">
+    <value>Confirmer le nouveau mot de passe</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="EnterOriginalPassword" xml:space="preserve">
+    <value>Veuillez saisir le mot de passe actuel.</value>
+    <comment>changepassword.aspx</comment>
+  </data>
+  <data name="EnterNewPassword" xml:space="preserve">
+    <value>Veuillez saisir un nouveau mot de passe.</value>
+    <comment>changepassword.aspx</comment>
+  </data>
+  <data name="ChangePasswordButton" xml:space="preserve">
+    <value>Modifier le mot de passe</value>
+    <comment>changepassword.aspx</comment>
+  </data>
+  <data name="PasswordChangedSuccess" xml:space="preserve">
+    <value>Votre mot de passe a été modifié avec succès.</value>
+    <comment>changepassword.aspx</comment>
+  </data>
+  <data name="PasswordMinLength" xml:space="preserve">
+    <value>Le mot de passe doit comporter au moins 5 caractères.</value>
+    <comment>changepassword.aspx</comment>
+  </data>
+  <data name="PasswordMismatch" xml:space="preserve">
+    <value>Les mots de passe ne correspondent pas.</value>
+    <comment>changepassword.aspx</comment>
+  </data>
+  <data name="RequestAccountLink" xml:space="preserve">
+    <value>Créer un compte</value>
+    <comment>getpwd.aspx, Unauthorized.master, login.aspx</comment>
+  </data>
+  <data name="AccuracyRetentionBody" xml:space="preserve">
+    <value>Cercis s’efforce de maintenir des dossiers exacts et à jour concernant les renseignements personnels, et vous pouvez communiquer avec Cercis à tout moment pour vous assurer que nos dossiers vous concernant sont exacts et à jour. Cercis conserve vos renseignements personnels uniquement aussi longtemps que nécessaire pour notre relation d’affaires ou conformément aux exigences légales.</value>
+  </data>
+  <data name="CloseButtonText" xml:space="preserve">
+    <value>Fermer</value>
+    <comment>modals, default.aspx</comment>
+  </data>
+  <data name="CollectionUseDisclosureBody" xml:space="preserve">
+    <value>Cercis ne recueille que les renseignements personnels nécessaires pour servir sa clientèle. Cercis protège ces renseignements en limitant l’accès afin d’assurer le respect de votre vie privée. Cercis peut conclure des contrats avec des agents, des entrepreneurs et d’autres tiers afin de fournir des services dont vous pourriez avoir besoin, et peut communiquer vos renseignements personnels à un tiers aux fins de vous offrir un service de qualité. Le cas échéant, Cercis prendra les mesures nécessaires pour s’assurer que ces tiers maintiennent la confidentialité de vos renseignements.</value>
+  </data>
+  <data name="CollectionUseDisclosureTitle" xml:space="preserve">
+    <value>Collecte, utilisation et divulgation des renseignements personnels</value>
+  </data>
+  <data name="ConsentBody" xml:space="preserve">
+    <value>La collecte, l’utilisation et la communication de vos renseignements personnels nécessitent votre consentement. Le consentement peut être donné expressément ou être implicite. Par votre utilisation des produits ou services de Cercis, votre consentement à l’ensemble de ses pratiques de collecte, d’utilisation et de communication est implicite. La communication de renseignements sans votre consentement peut survenir si elle est requise par les autorités policières ou dans la mesure nécessaire pour se conformer aux exigences légales ou réglementaires. Vous pouvez retirer ou modifier votre consentement à tout moment, mais tout retrait ou modification de consentement pourrait affecter la capacité de Cercis à vous fournir ses services.</value>
+  </data>
+  <data name="ConsentTitle" xml:space="preserve">
+    <value>Consentement</value>
+  </data>
+  <data name="LoginMasterPageTitle" xml:space="preserve">
+    <value>Cercis | Connexion</value>
+    <comment>login.aspx</comment>
+  </data>
+  <data name="PrivacyIntroBody" xml:space="preserve">
+    <value>La présente déclaration de confidentialité de Cercis Inc. (« Cercis ») est fondée sur la Loi sur la protection des renseignements personnels et les documents électroniques (la « Loi ») et fournit une description générale de la responsabilité de Cercis en ce qui concerne la collecte, l’utilisation et la communication des renseignements personnels. Sur demande, Cercis mettra à disposition de l’information concernant ses politiques et pratiques relatives à la gestion des renseignements personnels.</value>
+  </data>
+  <data name="PrivacyLinkText" xml:space="preserve">
+    <value>Confidentialité</value>
+    <comment>Unauthorized.master</comment>
+  </data>
+  <data name="PrivacyStatementTitle" xml:space="preserve">
+    <value>Déclaration de confidentialité</value>
+    <comment>Unauthorized.master</comment>
+  </data>
+  <data name="PrivacyTitle" xml:space="preserve">
+    <value>Confidentialité</value>
+    <comment>Unauthorized.master</comment>
+  </data>
+  <data name="InvoicePageTitle" xml:space="preserve">
+    <value>Facture | Cercis</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="CompanyAddressLine1" xml:space="preserve">
+    <value>C. P. 81187</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="CompanyAddressLine2" xml:space="preserve">
+    <value>Ancaster (Ontario) L9G 4X2</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="InvoiceHeader" xml:space="preserve">
+    <value>Facture</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="InvoiceNumberLabel" xml:space="preserve">
+    <value>Numéro de facture :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="InvoiceDateLabel" xml:space="preserve">
+    <value>Date de facture :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="OrderNumberLabel" xml:space="preserve">
+    <value>Numéro de commande :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="TermsLabel" xml:space="preserve">
+    <value>Conditions :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="SalesRepLabel" xml:space="preserve">
+    <value>Représentant des ventes :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="ShipViaLabel" xml:space="preserve">
+    <value>Mode d'expédition :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="RequestedShipDateLabel" xml:space="preserve">
+    <value>Date d'expédition demandée :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="ShipDateLabel" xml:space="preserve">
+    <value>Date d'expédition :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="OrderConfirmationDateLabel" xml:space="preserve">
+    <value>Date de confirmation de la commande :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="POSentDateLabel" xml:space="preserve">
+    <value>Date d'envoi du bon de commande :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="ShipToHeader" xml:space="preserve">
+    <value>Expédier à :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="BillToHeader" xml:space="preserve">
+    <value>Facturer à :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="CatalogLabel" xml:space="preserve">
+    <value>Catalogue :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="InvoiceGridEmpty" xml:space="preserve">
+    <value>Aucun produit sur ce présentoir.</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="DiscountHeader" xml:space="preserve">
+    <value>Rabais</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="EachPriceHeader" xml:space="preserve">
+    <value>Prix unitaire</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="TotalHeader" xml:space="preserve">
+    <value>Total</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="NotesLabel" xml:space="preserve">
+    <value>Remarques :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="SubTotalLabel" xml:space="preserve">
+    <value>Sous-total</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="Discount1Label" xml:space="preserve">
+    <value>Rabais 1 :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="Discount2Label" xml:space="preserve">
+    <value>Rabais 2 :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="Discount3Label" xml:space="preserve">
+    <value>Rabais 3 :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="Discount4Label" xml:space="preserve">
+    <value>Rabais 4 :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="Discount5Label" xml:space="preserve">
+    <value>Rabais 5 :</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="FreightLabel" xml:space="preserve">
+    <value>Transport</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="GSTLabel" xml:space="preserve">
+    <value>TPS</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="CompanyPhoneNumber" xml:space="preserve">
+    <value>1-905-807-6152</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="CompanyFaxNumber" xml:space="preserve">
+    <value>1-888-733-2850</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="CompanyEmailAddress" xml:space="preserve">
+    <value>info@cercis.com</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="OrdersPageTitle" xml:space="preserve">
+    <value>Commandes | Cercis</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="ToBeShippedTab" xml:space="preserve">
+    <value>À expédier</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="ShipmentHistoryTab" xml:space="preserve">
+    <value>Historique d'expédition</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="ShipWeekLabel" xml:space="preserve">
+    <value>Semaine d'expédition :</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="PlacedLabel" xml:space="preserve">
+    <value>Commandé le :</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="PrintOrderConfirmationButton" xml:space="preserve">
+    <value>Imprimer le récapitulatif de la commande</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="PrintInvoiceButton" xml:space="preserve">
+    <value>Imprimer la facture</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="PendingLabel" xml:space="preserve">
+    <value>En attente</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="GrandTotalLabel" xml:space="preserve">
+    <value>Total général</value>
+    <comment>order.aspx</comment>
+  </data>
+  <data name="OrderConfirmationPageTitle" xml:space="preserve">
+    <value>Confirmation de commande | Cercis</value>
+    <comment>OrderConfirmation.aspx</comment>
+  </data>
+  <data name="OrderConfirmationHeader" xml:space="preserve">
+    <value>Sommaire de commande</value>
+    <comment>OrderConfirmation.aspx</comment>
+  </data>
+  <data name="DateLabel" xml:space="preserve">
+    <value>Date :</value>
+    <comment>OrderConfirmation.aspx</comment>
+  </data>
+  <data name="OrderDateLabel" xml:space="preserve">
+    <value>Date de commande :</value>
+    <comment>OrderConfirmation.aspx</comment>
+  </data>
+  <data name="UPCHeader" xml:space="preserve">
+    <value>UPC</value>
+    <comment>OrderConfirmation.aspx</comment>
+  </data>
+  <data name="RedbudMasterTitle" xml:space="preserve">
+    <value>Cercis</value>
+    <comment>Redbud.Master</comment>
+  </data>
+  <data name="RedbudLogoAltText" xml:space="preserve">
+    <value>Logo Cercis</value>
+    <comment>Redbud.Master</comment>
+  </data>
+  <data name="UnauthorizedMasterTitle" xml:space="preserve">
+    <value>Cercis | Connexion</value>
+    <comment>Unauthorized.master</comment>
+  </data>
+  <data name="UnauthorizedOgTitle" xml:space="preserve">
+    <value>Cercis</value>
+    <comment>Unauthorized.master</comment>
+  </data>
+  <data name="ToggleNavigationText" xml:space="preserve">
+    <value>Basculer la navigation</value>
+    <comment>Redbud.Master</comment>
+  </data>
+  <data name="ResourcesPageTitle" xml:space="preserve">
+    <value>Ressources | Cercis</value>
+    <comment>resources.aspx</comment>
+  </data>
+  <data name="StaffResourcesHeader" xml:space="preserve">
+    <value>Ressources pour le personnel</value>
+    <comment>resources.aspx</comment>
+  </data>
+  <data name="TempPasswordPageTitle" xml:space="preserve">
+    <value>Définir le mot de passe | Cercis</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="ResetPasswordHeader" xml:space="preserve">
+    <value>Définir le mot de passe</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="ContinueButtonText" xml:space="preserve">
+    <value>Continuer</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="TempPasswordIntroText" xml:space="preserve">
+    <value>Vous vous êtes connecté avec un mot de passe temporaire. Veuillez définir un nouveau mot de passe.</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="EnterNewPasswordMessage" xml:space="preserve">
+    <value>Veuillez saisir un nouveau mot de passe.</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="PasswordsDoNotMatchMessage" xml:space="preserve">
+    <value>Les mots de passe ne correspondent pas</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="SetNewPasswordButton" xml:space="preserve">
+    <value>Réinitialiser</value>
+    <comment>temppassword.aspx</comment>
+  </data>
+  <data name="CaseQtyHeader" xml:space="preserve">
+    <value>Qté par boîte</value>
+    <comment>orderdetail.aspx</comment>
+  </data>
+  <data name="CartPageTitle" xml:space="preserve">
+    <value>Mon panier | Cercis</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="CartSuccessMessage" xml:space="preserve">
+    <value>Succès !</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="YourShoppingCartHeader" xml:space="preserve">
+    <value>Votre panier</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="PurchaseOrderLabel" xml:space="preserve">
+    <value>Bon de commande #</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="PurchaseOrderTooLong" xml:space="preserve">
+    <value>Le numéro du bon de commande ne peut pas dépasser 20 caractères</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="CartEmptyText" xml:space="preserve">
+    <value>Votre panier est vide.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="DraftOrderHeader" xml:space="preserve">
+    <value>Commande brouillon #</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="OrderDetailsTitle" xml:space="preserve">
+    <value>Détails de la commande</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="RequestedShipWeekHeader" xml:space="preserve">
+    <value>Semaine d'expédition demandée</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="DisplayHeader" xml:space="preserve">
+    <value>Affichage</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="PriceHeader" xml:space="preserve">
+    <value>Prix</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="DeleteAllButton" xml:space="preserve">
+    <value>Tout supprimer</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="SubmitOrdersButton" xml:space="preserve">
+    <value>Soumettre la/les commande(s)</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="TermsAndConditionsHeader" xml:space="preserve">
+    <value>Conditions générales.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="TermsConfirmationSent" xml:space="preserve">
+    <value>Une confirmation sera envoyée dès que la commande sera traitée.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="TermsAdditionalFreight" xml:space="preserve">
+    <value>Des frais de transport supplémentaires peuvent être exigés pour les lieux d'expédition éloignés au Canada.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="TermsAvailabilityWeather" xml:space="preserve">
+    <value>La disponibilité des produits dépend des conditions météorologiques et des récoltes.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="TermsDeliveryWeather" xml:space="preserve">
+    <value>La date de livraison dépend des conditions météorologiques et des récoltes.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="TermsQualityConcerns" xml:space="preserve">
+    <value>Les préoccupations concernant la qualité doivent être communiquées dans un délai de cinq jours ouvrables et les dommages notés sur le connaissement.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="DeleteAllConfirm" xml:space="preserve">
+    <value>Êtes-vous certain de vouloir supprimer TOUTES les commandes de votre panier ?
+
+Cette action est irréversible !</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="DeleteConfirm" xml:space="preserve">
+    <value>Êtes-vous certain de vouloir supprimer la commande sélectionnée de votre panier ?
+
+Cette action est irréversible !</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="WhatIsPersonalInformationBody" xml:space="preserve">
+    <value>Un renseignement personnel est, essentiellement, toute information concernant une personne identifiable.</value>
+  </data>
+  <data name="WhatIsPersonalInformationTitle" xml:space="preserve">
+    <value>Qu’est-ce qu’un renseignement personnel ?</value>
+  </data>
+  <data name="ErrorPageTitle" xml:space="preserve">
+    <value>Cercis | Erreur</value>
+    <comment>error.aspx</comment>
+  </data>
+  <data name="ApplicationErrorHeader" xml:space="preserve">
+    <value>Une erreur d'application s'est produite</value>
+    <comment>error.aspx</comment>
+  </data>
+  <data name="InnerErrorMessageLabel" xml:space="preserve">
+    <value>Message d'erreur interne :</value>
+    <comment>error.aspx</comment>
+  </data>
+  <data name="ErrorMessageLabel" xml:space="preserve">
+    <value>Message d'erreur :</value>
+    <comment>error.aspx</comment>
+  </data>
+  <data name="ReturnToDefaultPrefix" xml:space="preserve">
+    <value>Retourner à votre</value>
+    <comment>error.aspx</comment>
+  </data>
+  <data name="ReturnToDefaultLinkText" xml:space="preserve">
+    <value>Page par défaut</value>
+    <comment>error.aspx</comment>
+  </data>
+  <data name="DownloadConfirmationTitle" xml:space="preserve">
+    <value>Télécharger la facture</value>
+    <comment>download-confirmaton.aspx</comment>
+  </data>
+  <data name="RegisterPageTitle" xml:space="preserve">
+    <value>Cercis | S’inscrire</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="GenericErrorMessage" xml:space="preserve">
+    <value>Une erreur inattendue s’est produite. Veuillez réessayer.</value>
+    <comment>common</comment>
+  </data>
+  <data name="InvalidEmailAddressError" xml:space="preserve">
+    <value>L’adresse courriel fournie n’est pas valide.</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="InvalidAlternateEmailAddressError" xml:space="preserve">
+    <value>L’adresse courriel secondaire fournie n’est pas valide.</value>
+    <comment>account.aspx</comment>
+  </data>
+  <data name="CartAddRackSuccess" xml:space="preserve">
+    <value>Les présentoirs ont été ajoutés à votre panier avec succès. Vérifier puis finaliser la commande en cliquant sur 'Soumettre la/les commande(s)‘</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="CartDeleteAllSuccess" xml:space="preserve">
+    <value>Toutes les commandes ont été supprimées de votre panier avec succès.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="SubmitOrderButton" xml:space="preserve">
+    <value>Soumettre la commande</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="OrdersSubmittedSuccess" xml:space="preserve">
+    <value>La/les commande(s) ont été soumises avec succès.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="SelectedOrdersDeletedSuccess" xml:space="preserve">
+    <value>La (les) commande(s) sélectionnée(s) ont été supprimées de votre panier avec succès.</value>
+    <comment>cart.aspx</comment>
+  </data>
+  <data name="LoginPageTitle" xml:space="preserve">
+    <value>Cercis | Technologies du commerce de détail</value>
+    <comment>login.aspx</comment>
+  </data>
+  <data name="ApplicationSafeErrorMessage" xml:space="preserve">
+    <value>Une erreur s’est produite dans l’application. Un courriel a été envoyé pour signaler le problème.&lt;br /&gt;&lt;br /&gt; En attendant, veuillez réessayer l’opération. Si le problème persiste, veuillez contacter &lt;a href="mailto:{0}"&gt;Cercis&lt;/a&gt;.</value>
+    <comment>error.aspx</comment>
+  </data>
+  <data name="TraySingular" xml:space="preserve">
+    <value>Plateau</value>
+    <comment>default.aspx rack tray singular</comment>
+  </data>
+  <data name="TrayPlural" xml:space="preserve">
+    <value>Plateaux</value>
+    <comment>default.aspx rack tray plural</comment>
+  </data>
+  <data name="SmartStackSingular" xml:space="preserve">
+    <value>Smart Stack</value>
+    <comment>default.aspx smart stack singular</comment>
+  </data>
+  <data name="SmartStackPlural" xml:space="preserve">
+    <value>Smart Stacks</value>
+    <comment>default.aspx smart stack plural</comment>
+  </data>
+  <data name="ExtraDataLabel" xml:space="preserve">
+    <value>Données supplémentaires :</value>
+  </data>
+  <data name="OrderNotFoundMessage" xml:space="preserve">
+    <value>Commande introuvable</value>
+    <comment>orderdetail.aspx</comment>
+  </data>
+  <data name="RackNotFoundMessage" xml:space="preserve">
+    <value>Support introuvable</value>
+    <comment>forms/rackdetail.aspx.cs</comment>
+  </data>
+  <data name="NotApplicableText" xml:space="preserve">
+    <value>S/O</value>
+    <comment>orderdetail.aspx</comment>
+  </data>
+  <data name="NotAvailableText" xml:space="preserve">
+    <value>Non disponible</value>
+    <comment>orderdetail.aspx</comment>
+  </data>
+  <data name="CompanyTaxNumber" xml:space="preserve">
+    <value>#869614107</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="TaxTypeFormat" xml:space="preserve">
+    <value>{0} ({1})</value>
+    <comment>invoice.aspx</comment>
+  </data>
+  <data name="NoStoreSelectedMessage" xml:space="preserve">
+    <value>Aucun magasin n'est sélectionné pour la commande !</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="ShippingInfoRequiredMessage" xml:space="preserve">
+    <value>Les informations d'expédition sont requises pour {0} !</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="BillingInfoRequiredMessage" xml:space="preserve">
+    <value>Les informations de facturation sont requises pour {0} !</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="OrdersAddedToCartMessage" xml:space="preserve">
+    <value>Votre(vos) commande(s) ont été ajoutées à votre panier. Veuillez visiter votre panier pour terminer le processus de paiement, ou continuez vos achats pour ajouter des articles supplémentaires.</value>
+    <comment>default.aspx</comment>
+  </data>
+  <data name="RecaptchaFailedMessage" xml:space="preserve">
+    <value>La vérification reCAPTCHA a échoué.</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="DuplicateEmailConfirmPrompt" xml:space="preserve">
+    <value>IIl semble que cette adresse courriel soit déjà associée à un compte.
+
+Voulez-vous accéder au formulaire de récupération de mot de passe pour le recevoir par courriel ?</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="RegistrationEmailSentAlert" xml:space="preserve">
+    <value>Votre demande a été envoyée à l’équipe d’administration de Cercis. Elle sera examinée dans les plus brefs délais, et vos identifiants de connexion vous seront envoyés par courriel une fois le traitement terminé. Merci de votre patience.</value>
+    <comment>register.aspx</comment>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Cercis</value>
+  </data>
+  <data name="Language_en" xml:space="preserve">
+    <value>Anglais</value>
+  </data>
+  <data name="Language_fr" xml:space="preserve">
+    <value>Français</value>
+  </data>
+  <data name="SuggestedRetailHeader" xml:space="preserve">
+    <value>Prix de détail</value>
+  </data>
+  <data name="PreferredLanguage" xml:space="preserve">
+    <value>Langue préférée</value>
+  </data>
+  <data name="PreferredLanguageHeader" xml:space="preserve">
+    <value>Langue préférée</value>
+  </data>
+  <data name="ChangePasswordTitle" xml:space="preserve">
+    <value>Modifier le mot de passe</value>
+  </data>
+  <data name="VolumeDiscountText" xml:space="preserve">
+    <value>Remise de volume</value>
+  </data>
+  <data name="CustomizeOrderRequiresFormat" xml:space="preserve">
+    <value>Votre commande nécessite encore {0} {1}</value>
+  </data>
+  <data name="CustomizeReachedMinimumFormat" xml:space="preserve">
+    <value>Vous avez atteint le minimum. Vous pouvez ajouter {0} {1}.</value>
+  </data>
+  <data name="CustomizeReachedFullOrder" xml:space="preserve">
+    <value>Vous avez atteint la quantité maximale.</value>
+  </data>
+  <data name="MinValueReachedMessage" xml:space="preserve">
+    <value>Désolé, la valeur minimale a été atteinte.</value>
+  </data>
+  <data name="ContactEmailLabel" xml:space="preserve">
+    <value>Courriel : </value>
+  </data>
+  <data name="ContactPhoneLabel" xml:space="preserve">
+    <value>Téléphone :</value>
+  </data>
+  <data name="BookingDeadline" xml:space="preserve">
+    <value>Date limite</value>
+  </data>
+  <data name="ContactUs" xml:space="preserve">
+    <value>Contactez-nous</value>
+  </data>
+  <data name="LoginHeaderText" xml:space="preserve">
+    <value>La façon facile de commander des plantes</value>
+  </data>
+  <data name="NavCart" xml:space="preserve">
+    <value>Panier</value>
+  </data>
+  <data name="ShopIntro1" xml:space="preserve">
+    <value>Choisissez vos quantités pour les semaines d’expédition désirées, puis cliquer sur ‘’Créer et voir la commande’’</value>
+  </data>
+  <data name="ShopIntro2" xml:space="preserve">
+    <value>Pour passer d’autres commandes, revenez sur cette page et ajoutez des articles.</value>
+  </data>
+  <data name="SignUpLabel" xml:space="preserve">
+    <value>S’inscrire</value>
+  </data>
+  <data name="OrderConfirmationNotes" xml:space="preserve">
+    <value>Une fois que la commande sera traitée, le fournisseur vous enverra une confirmation de commande, incluant les frais de transport et les taxes applicables.</value>
+  </data>
+  <data name="OrderSummaryDateLabel" xml:space="preserve">
+    <value>Date du récapitulatifde la commande :</value>
+  </data>
+  <data name="PasswordNoChange" xml:space="preserve">
+    <value>Le nouveau mot de passe doit être différent de l’actuel</value>
+  </data>
+  <data name="AddressRequired" xml:space="preserve">
+    <value>L’adresse est obligatoire.</value>
+  </data>
+  <data name="CityRequired" xml:space="preserve">
+    <value>La ville est obligatoire.</value>
+  </data>
+  <data name="CompanyNameRequired" xml:space="preserve">
+    <value>Le nom du magasin est obligatoire.</value>
+  </data>
+  <data name="ConfirmPasswordRequired" xml:space="preserve">
+    <value>La confirmation du mot de passe est obligatoire.</value>
+  </data>
+  <data name="ContactRequired" xml:space="preserve">
+    <value>Votre nom est obligatoire.</value>
+  </data>
+  <data name="EmailInvalid" xml:space="preserve">
+    <value>Veuillez entrer une adresse courriel valide.</value>
+  </data>
+  <data name="EmailRequired" xml:space="preserve">
+    <value>L’adresse courriel est obligatoire.</value>
+  </data>
+  <data name="OriginalPasswordRequired" xml:space="preserve">
+    <value>Le mot de passe actuel est obligatoire.</value>
+  </data>
+  <data name="PasswordRequired" xml:space="preserve">
+    <value>Le mot de passe est obligatoire.</value>
+  </data>
+  <data name="PhoneInvalid" xml:space="preserve">
+    <value>Veuillez entrer un numéro de téléphone valide.</value>
+  </data>
+  <data name="PhoneRequired" xml:space="preserve">
+    <value>Le numéro de téléphone est obligatoire.</value>
+  </data>
+  <data name="PostalCodeRequired" xml:space="preserve">
+    <value>Le code postal est obligatoire.</value>
+  </data>
+</root>
